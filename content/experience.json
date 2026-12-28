@@ -1,0 +1,17 @@
+{
+  "heading": "Experience",
+  "intro": "At Innovex Solutions since 2019. I wrote the apps before I ran the servers.",
+  "roles": [
+    { "title": "Lead DevOps Engineer", "dates": "Jan 2026 to now", "text": "I set the direction for infrastructure and delivery, own client deployments and security operations, and mentor the DevOps engineers." },
+    { "title": "DevOps Engineer", "dates": "Oct 2023 to Dec 2025", "text": "Jenkins pipelines, Kubernetes with Helm, Terraform, and the first deployments on clients' own servers." },
+    { "title": "Junior DevOps Engineer", "dates": "Sep 2022 to Sep 2023", "text": "Moved applications into Docker, automated builds with Bash and Python, and wrote the runbooks." },
+    { "title": "Mobile Software Developer", "dates": "Jul 2019 to Aug 2022", "text": "Led delivery of the MyResque Android app in Java and Kotlin, then worked on version two in Flutter." }
+  ],
+  "credentialsHeading": "Certifications and education",
+  "credentials": [
+    "Kubernetes and Cloud Native Associate, The Linux Foundation",
+    "AWS Certified Cloud Practitioner",
+    "BSc and Diploma in Information Technology, JKUAT",
+    "Software Engineering, Android, Moringa School"
+  ]
+}

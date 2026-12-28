@@ -1,0 +1,11 @@
+{
+  "heading": "Writing",
+  "intro": "How everyday DevOps tools work underneath, on [Medium](https://medium.com/@duncank.njuguna):",
+  "articles": [
+    { "title": "Ansible SSH Password Access, Secured with Ansible Vault", "date": "Nov 2026", "link": "https://medium.com/@duncank.njuguna/ansible-ssh-password-access-secured-with-ansible-vault-51841d83af58" },
+    { "title": "Docker Networking Explained, Part 2: Multi-Host, Advanced Drivers", "date": "Sep 2026", "link": "https://medium.com/@duncank.njuguna/docker-networking-explained-part-2-multi-host-advanced-drivers-4cfde62130ab" },
+    { "title": "Docker Networking, Part 1: Foundations & Single-Host Drivers", "date": "Aug 2026", "link": "https://medium.com/@duncank.njuguna/docker-networking-part-1-foundations-single-host-drivers-9b40fce27140" },
+    { "title": "Podman vs Docker: A Look at Their Architecture", "date": "Jun 2026", "link": "https://medium.com/@duncank.njuguna/podman-vs-docker-a-look-at-their-architecture-a10ecdd073af" },
+    { "title": "Your Docker Image Doesn’t Contain Ubuntu — And That’s the Point", "date": "Jun 2026", "link": "https://medium.com/@duncank.njuguna/your-docker-image-doesnt-contain-ubuntu-and-that-s-the-point-e4b2aab7be0c" }
+  ]
+}

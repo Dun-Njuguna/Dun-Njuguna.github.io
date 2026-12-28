@@ -1,0 +1,15 @@
+{
+  "photo": "",
+  "photoDescription": "Portrait of Duncan Kariuki",
+  "name": "Duncan Kariuki",
+  "role": "Lead DevOps Engineer in Nairobi, Kenya",
+  "intro": [
+    "I run the pipelines, infrastructure and security controls behind a claims platform used by more than 15 insurers.",
+    "Some of them run it in the cloud. Others run it on their own servers, and I built the rollout that gets it there."
+  ],
+  "buttons": [
+    { "label": "Send me an email", "link": "mailto:duncank.njuguna@gmail.com" },
+    { "label": "See my GitHub", "link": "https://github.com/Dun-Njuguna" }
+  ],
+  "status": "Learning MLOps: MLflow, Kubeflow and model serving"
+}

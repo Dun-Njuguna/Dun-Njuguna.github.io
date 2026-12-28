@@ -1,0 +1,21 @@
+{
+  "url": "https://dun-njuguna.github.io/",
+  "title": "Duncan Kariuki, Lead DevOps Engineer",
+  "description": "Lead DevOps Engineer in Nairobi. I run the pipelines, infrastructure and security controls behind a claims platform for insurers, and I'm moving into MLOps.",
+  "sections": ["work", "stack", "projects", "experience", "writing", "contact"],
+  "menu": [
+    { "label": "Work", "link": "#work" },
+    { "label": "Projects", "link": "#projects" },
+    { "label": "Writing", "link": "#writing" },
+    { "label": "Contact", "link": "#contact" }
+  ],
+  "themeButton": { "toDark": "Dark mode", "toLight": "Light mode" },
+  "logoLabel": "Duncan Kariuki, back to top",
+  "footer": {
+    "text": "Duncan Kariuki, Nairobi",
+    "links": [
+      { "label": "Site source", "link": "https://github.com/Dun-Njuguna/dun-njuguna.github.io" },
+      { "label": "Privacy policy", "link": "privacy-policy/" }
+    ]
+  }
+}

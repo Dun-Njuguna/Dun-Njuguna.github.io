@@ -1,0 +1,26 @@
+{
+  "heading": "Work",
+  "intro": "What I've built at [Innovex Solutions](#experience), for clients in a regulated industry:",
+  "items": [
+    { "title": "Separate deployments for each client", "text": "Containerised services released through a bastion, with manual approval gates and configuration kept per client." },
+    { "title": "Cloud to on-premises moves", "text": "An Ansible rollout that sets up the VPN, Docker, database, nginx and monitoring. I also plan the downtime and run the go-live." },
+    { "title": "A replica database per client", "text": "PostgreSQL logical replication, set up by a Python tool that tunnels through the bastion to private servers." },
+    { "title": "Blob storage without the cloud", "text": "A small FastAPI and Redis service that replaces Azure Blob Storage on a client's own hardware." },
+    { "title": "Security and policy", "text": "Threat detection with Sentinel and Defender, incident response, pen-test scoping, and policies that reference ISO 27001 and NIST CSF." }
+  ],
+  "pipeline": {
+    "show": true,
+    "caption": "One run of a release pipeline I built. Security scans take {scan} of its {total} minutes.",
+    "scanLabel": "Security scan",
+    "otherLabel": "Build and deploy",
+    "stages": [
+      { "name": "SonarQube", "seconds": 592, "scan": true },
+      { "name": "Gitleaks", "seconds": 33, "scan": true },
+      { "name": "Trivy, files", "seconds": 32, "scan": true },
+      { "name": "Docker build", "seconds": 442, "scan": false },
+      { "name": "Trivy, image", "seconds": 196, "scan": true },
+      { "name": "Deploy", "seconds": 131, "scan": false },
+      { "name": "Cleanup", "seconds": 57, "scan": false }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "heading": "Projects",
+  "intro": "My client work is private, so these are the ones you can read:",
+  "items": [
+    { "title": "azure-scaleset-infra", "tag": "Terraform", "link": "https://github.com/Dun-Njuguna/azure-scaleset-infra", "text": "An autoscaling Azure platform with three environments from one codebase. Servers have no public addresses, the database password never reaches Terraform state, and every push is tested without a cloud account." },
+    { "title": "form_steward", "tag": "Flutter", "link": "https://github.com/Dun-Njuguna/form_steward", "text": "A package that builds multi-step, validated forms from a JSON file." },
+    { "title": "Whisk and Serve", "tag": "Flutter", "link": "https://github.com/Dun-Njuguna/whisk-and-serve", "text": "A recipe app split into core, explore and favourites modules." }
+  ]
+}

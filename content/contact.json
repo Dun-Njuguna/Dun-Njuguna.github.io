@@ -1,0 +1,13 @@
+{
+  "heading": "Contact",
+  "lines": [
+    "Email me at [duncank.njuguna@gmail.com](mailto:duncank.njuguna@gmail.com)",
+    "Or call [+254 743 422 726](tel:+254743422726)"
+  ],
+  "links": [
+    { "label": "LinkedIn", "link": "https://www.linkedin.com/in/duncan-kariuki" },
+    { "label": "GitHub", "link": "https://github.com/Dun-Njuguna" },
+    { "label": "Medium", "link": "https://medium.com/@duncank.njuguna" },
+    { "label": "X", "link": "https://x.com/njuguna__duncan" }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "heading": "Stack",
+  "intro": "The tools I use, and the ones I'm learning:",
+  "groups": [
+    { "name": "Cloud and infrastructure", "tools": ["Azure", "AWS", "Terraform", "Ansible", "Docker", "Kubernetes", "Helm", "Linux", "nginx"] },
+    { "name": "Delivery", "tools": ["Jenkins", "Bitbucket Pipelines", "GitHub Actions", "Python", "Bash"] },
+    { "name": "Security", "tools": ["Sentinel", "Defender for Cloud", "SonarQube", "Trivy", "Gitleaks", "Ansible Vault"] },
+    { "name": "Data and monitoring", "tools": ["PostgreSQL", "Redis", "Prometheus", "Grafana", "Azure Monitor"] },
+    { "name": "Learning now", "tools": ["MLflow", "Kubeflow", "Airflow"], "outline": true }
+  ]
+}
