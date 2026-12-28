@@ -2,7 +2,7 @@
   "photo": "",
   "photoDescription": "Portrait of Duncan Kariuki",
   "name": "Duncan Kariuki",
-  "role": "Lead DevOps Engineer in Nairobi, Kenya",
+  "role": "DevOps Engineer",
   "intro": [
     "I run the pipelines, infrastructure and security controls behind a claims platform used by more than 15 insurers.",
     "Some of them run it in the cloud. Others run it on their own servers, and I built the rollout that gets it there."
