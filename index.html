@@ -1,1 +1,127 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><link rel="icon" href="/favicon.ico"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#000000"/><meta name="description" content="Duncan Kariuki portfolio"/><meta name="keywords" content="Duncan, Kariuki, Portfolio"/><meta property="og:title" content="Duncan Kariuki portfolio"/><meta property="og:type" content="website"/><meta property="og:url" content="https://dun-njuguna.github.io/"/><meta property="og:description" content="Duncan Kariuki portfolio"/><meta name="robots" content="index, follow"/><meta property="og:locale" content="en_EN"/><meta property="og:site_name" content="Duncan"/><meta property="twitter:title" content="Duncan Kariuki portfolio"/><meta property="twitter:description" content="Duncan Kariuki portfolio."/><meta property="twitter:site" content="https://dun-njuguna.github.io/"/><title>Duncan Kariuki - Portfolio Website</title><script defer="defer" src="/static/js/main.30c8b81a.js"></script></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Duncan Kariuki, Lead DevOps Engineer</title>
+<meta name="description" content="Lead DevOps Engineer in Nairobi. I run the pipelines, infrastructure and security controls behind a claims platform for insurers, and I'm moving into MLOps.">
+<meta property="og:title" content="Duncan Kariuki, Lead DevOps Engineer">
+<meta property="og:description" content="Lead DevOps Engineer in Nairobi. I run the pipelines, infrastructure and security controls behind a claims platform for insurers, and I'm moving into MLOps.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dun-njuguna.github.io/">
+<link rel="icon" href="favicon.ico">
+<script>{let t;try{t=localStorage.theme}catch{}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="logo" href="#" aria-label="Duncan Kariuki, back to top"><svg aria-hidden="true" version="1.0" xmlns="http://www.w3.org/2000/svg"
+ width="400" height="410" viewBox="320 300 400 410"
+ preserveAspectRatio="xMidYMid meet">
+
+<g transform="translate(0.000000,980.000000) scale(0.100000,-0.100000)"
+fill="currentColor" stroke="none">
+<path d="M4237 6574 c469 -69 778 -336 869 -749 20 -91 24 -342 6 -412 -5 -24
+-8 -43 -6 -43 3 0 87 63 187 140 100 77 222 170 271 208 48 37 120 92 160 123
+39 30 179 138 311 239 132 101 268 205 303 233 34 27 62 46 62 43 0 -3 -161
+-148 -357 -323 -197 -175 -466 -414 -598 -532 -132 -118 -261 -233 -286 -255
+-25 -23 -162 -144 -303 -271 -275 -245 -325 -282 -435 -320 -143 -50 -206 -55
+-717 -55 l-474 0 0 995 0 995 451 0 c356 0 473 -3 556 -16z m1553 -1379 c380
+-74 645 -272 767 -572 47 -115 64 -197 70 -348 12 -295 -76 -540 -262 -729
+-87 -89 -160 -141 -275 -197 -224 -109 -400 -132 -978 -127 l-373 3 1 623 c0
+418 -3 622 -10 622 -6 0 -309 -225 -675 -499 -366 -275 -665 -497 -665 -495 0
+3 17 19 37 37 41 36 170 151 693 617 201 178 529 471 730 649 201 179 394 352
+430 384 l65 59 180 -5 c106 -3 215 -12 265 -22z"/>
+<path fill="var(--bg)" d="M3786 6091 c-3 -5 -5 -232 -5 -505 l0 -496 162 0 c184 0 268 14 357
+58 116 59 190 141 230 257 26 74 36 219 21 300 -36 191 -179 334 -378 379 -78
+17 -377 23 -387 7z"/>
+<path fill="var(--bg)" d="M5292 4223 l3 -508 160 2 c248 2 360 37 471 148 96 96 134 195 134
+355 0 214 -84 362 -254 445 -96 47 -197 65 -372 65 l-144 0 2 -507z"/>
+</g>
+</svg>
+</a>
+<nav><a href="#work">Work</a>
+<a href="#projects">Projects</a>
+<a href="#writing">Writing</a>
+<a href="#contact">Contact</a></nav>
+<button id="theme" type="button"><span class="d">Dark mode</span><span class="l">Light mode</span></button></header>
+<main><div class="hero">
+<h1>Duncan Kariuki</h1><p class="role">Lead DevOps Engineer in Nairobi, Kenya</p>
+<div class="intro"><p>I run the pipelines, infrastructure and security controls behind a claims platform used by more than 15 insurers.</p>
+<p>Some of them run it in the cloud. Others run it on their own servers, and I built the rollout that gets it there.</p></div>
+<div class="btns"><a class="btn" href="mailto:duncank.njuguna@gmail.com">Send me an email</a>
+<a class="btn" href="https://github.com/Dun-Njuguna">See my GitHub</a></div>
+<p class="status">Learning MLOps: MLflow, Kubeflow and model serving</p></div>
+<section id="work"><h2>Work</h2><div><p class="lead">What I've built at <a href="#experience">Innovex Solutions</a>, for clients in a regulated industry:</p><ul class="rows"><li><h3>Separate deployments for each client</h3><p>Containerised services released through a bastion, with manual approval gates and configuration kept per client.</p></li>
+<li><h3>Cloud to on-premises moves</h3><p>An Ansible rollout that sets up the VPN, Docker, database, nginx and monitoring. I also plan the downtime and run the go-live.</p></li>
+<li><h3>A replica database per client</h3><p>PostgreSQL logical replication, set up by a Python tool that tunnels through the bastion to private servers.</p></li>
+<li><h3>Blob storage without the cloud</h3><p>A small FastAPI and Redis service that replaces Azure Blob Storage on a client's own hardware.</p></li>
+<li><h3>Security and policy</h3><p>Threat detection with Sentinel and Defender, incident response, pen-test scoping, and policies that reference ISO 27001 and NIST CSF.</p></li></ul><div class="pipe"><p>One run of a release pipeline I built. Security scans take 14 of its 25 minutes.</p>
+<div class="bar" aria-hidden="true"><i class="s" style="flex:592 0 0"></i>
+<i class="s" style="flex:33 0 0"></i>
+<i class="s" style="flex:32 0 0"></i>
+<i style="flex:442 0 0"></i>
+<i class="s" style="flex:196 0 0"></i>
+<i style="flex:131 0 0"></i>
+<i style="flex:57 0 0"></i></div>
+<ul><li>SonarQube <span class="soft">9m 52s</span></li>
+<li>Gitleaks <span class="soft">33s</span></li>
+<li>Trivy, files <span class="soft">32s</span></li>
+<li>Docker build <span class="soft">7m 22s</span></li>
+<li>Trivy, image <span class="soft">3m 16s</span></li>
+<li>Deploy <span class="soft">2m 11s</span></li>
+<li>Cleanup <span class="soft">57s</span></li></ul>
+<ul class="key"><li><i class="dot s"></i>Security scan</li><li><i class="dot"></i>Build and deploy</li></ul></div></div></section>
+<section id="stack"><h2>Stack</h2><div><p class="lead">The tools I use, and the ones I'm learning:</p><div class="group"><h3>Cloud and infrastructure</h3><ul class="pills"><li>Azure</li>
+<li>AWS</li>
+<li>Terraform</li>
+<li>Ansible</li>
+<li>Docker</li>
+<li>Kubernetes</li>
+<li>Helm</li>
+<li>Linux</li>
+<li>nginx</li></ul></div>
+<div class="group"><h3>Delivery</h3><ul class="pills"><li>Jenkins</li>
+<li>Bitbucket Pipelines</li>
+<li>GitHub Actions</li>
+<li>Python</li>
+<li>Bash</li></ul></div>
+<div class="group"><h3>Security</h3><ul class="pills"><li>Sentinel</li>
+<li>Defender for Cloud</li>
+<li>SonarQube</li>
+<li>Trivy</li>
+<li>Gitleaks</li>
+<li>Ansible Vault</li></ul></div>
+<div class="group"><h3>Data and monitoring</h3><ul class="pills"><li>PostgreSQL</li>
+<li>Redis</li>
+<li>Prometheus</li>
+<li>Grafana</li>
+<li>Azure Monitor</li></ul></div>
+<div class="group"><h3>Learning now</h3><ul class="pills out"><li>MLflow</li>
+<li>Kubeflow</li>
+<li>Airflow</li></ul></div></div></section>
+<section id="projects"><h2>Projects</h2><div><p class="lead">My client work is private, so these are the ones you can read:</p><ul class="cards"><li><a href="https://github.com/Dun-Njuguna/azure-scaleset-infra"><div class="head"><h3>azure-scaleset-infra</h3><span>Terraform</span></div><p>An autoscaling Azure platform with three environments from one codebase. Servers have no public addresses, the database password never reaches Terraform state, and every push is tested without a cloud account.</p></a></li>
+<li><a href="https://github.com/Dun-Njuguna/form_steward"><div class="head"><h3>form_steward</h3><span>Flutter</span></div><p>A package that builds multi-step, validated forms from a JSON file.</p></a></li>
+<li><a href="https://github.com/Dun-Njuguna/whisk-and-serve"><div class="head"><h3>Whisk and Serve</h3><span>Flutter</span></div><p>A recipe app split into core, explore and favourites modules.</p></a></li></ul></div></section>
+<section id="experience"><h2>Experience</h2><div><p class="lead">At Innovex Solutions since 2019. I wrote the apps before I ran the servers.</p><ul class="rows"><li><div class="head"><h3>Lead DevOps Engineer</h3><span>Jan 2026 to now</span></div><p>I set the direction for infrastructure and delivery, own client deployments and security operations, and mentor the DevOps engineers.</p></li>
+<li><div class="head"><h3>DevOps Engineer</h3><span>Oct 2023 to Dec 2025</span></div><p>Jenkins pipelines, Kubernetes with Helm, Terraform, and the first deployments on clients' own servers.</p></li>
+<li><div class="head"><h3>Junior DevOps Engineer</h3><span>Sep 2022 to Sep 2023</span></div><p>Moved applications into Docker, automated builds with Bash and Python, and wrote the runbooks.</p></li>
+<li><div class="head"><h3>Mobile Software Developer</h3><span>Jul 2019 to Aug 2022</span></div><p>Led delivery of the MyResque Android app in Java and Kotlin, then worked on version two in Flutter.</p></li></ul>
+<h3 class="sub">Certifications and education</h3><ul class="list soft"><li>Kubernetes and Cloud Native Associate, The Linux Foundation</li>
+<li>AWS Certified Cloud Practitioner</li>
+<li>BSc and Diploma in Information Technology, JKUAT</li>
+<li>Software Engineering, Android, Moringa School</li></ul></div></section>
+<section id="writing"><h2>Writing</h2><div><p class="lead">How everyday DevOps tools work underneath, on <a href="https://medium.com/@duncank.njuguna">Medium</a>:</p><ul class="rows"><li class="head"><a href="https://medium.com/@duncank.njuguna/ansible-ssh-password-access-secured-with-ansible-vault-51841d83af58">Ansible SSH Password Access, Secured with Ansible Vault</a><span>Nov 2026</span></li>
+<li class="head"><a href="https://medium.com/@duncank.njuguna/docker-networking-explained-part-2-multi-host-advanced-drivers-4cfde62130ab">Docker Networking Explained, Part 2: Multi-Host, Advanced Drivers</a><span>Sep 2026</span></li>
+<li class="head"><a href="https://medium.com/@duncank.njuguna/docker-networking-part-1-foundations-single-host-drivers-9b40fce27140">Docker Networking, Part 1: Foundations &amp; Single-Host Drivers</a><span>Aug 2026</span></li>
+<li class="head"><a href="https://medium.com/@duncank.njuguna/podman-vs-docker-a-look-at-their-architecture-a10ecdd073af">Podman vs Docker: A Look at Their Architecture</a><span>Jun 2026</span></li>
+<li class="head"><a href="https://medium.com/@duncank.njuguna/your-docker-image-doesnt-contain-ubuntu-and-that-s-the-point-e4b2aab7be0c">Your Docker Image Doesn’t Contain Ubuntu — And That’s the Point</a><span>Jun 2026</span></li></ul></div></section>
+<section id="contact"><h2>Contact</h2><div><div class="contact"><p>Email me at <a href="mailto:duncank.njuguna@gmail.com">duncank.njuguna@gmail.com</a></p>
+<p>Or call <a href="tel:+254743422726">+254 743 422 726</a></p></div><ul class="pills"><li style="padding:0"><a href="https://www.linkedin.com/in/duncan-kariuki">LinkedIn</a></li>
+<li style="padding:0"><a href="https://github.com/Dun-Njuguna">GitHub</a></li>
+<li style="padding:0"><a href="https://medium.com/@duncank.njuguna">Medium</a></li>
+<li style="padding:0"><a href="https://x.com/njuguna__duncan">X</a></li></ul></div></section></main>
+<footer><span>Duncan Kariuki, Nairobi</span><a href="https://github.com/Dun-Njuguna/dun-njuguna.github.io">Site source</a>
+<a href="privacy-policy/">Privacy policy</a></footer>
+<script>document.getElementById('theme').onclick=()=>{const r=document.documentElement,t=r.dataset.theme==='dark'?'light':'dark';r.dataset.theme=t;try{localStorage.theme=t}catch{}}</script>
+</body>
+</html>
